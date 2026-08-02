@@ -1,8 +1,7 @@
-import pytest
-from pathlib import Path
-from dev_agent_toolkit import tree
-from dev_agent_toolkit import diff
-from unittest.mock import patch, MagicMock
+from unittest.mock import MagicMock, patch
+
+from dev_agent_toolkit import diff, tree
+
 
 def test_get_ignore_spec(tmp_path):
     (tmp_path / ".gitignore").write_text("secret.txt\n")

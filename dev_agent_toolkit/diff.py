@@ -2,6 +2,7 @@ import argparse
 import subprocess
 import sys
 
+
 def get_git_diff(staged=False) -> str:
     """Gets git diff and strips unchanged lines to save tokens."""
     cmd = ["git", "diff", "--unified=1"] # Only 1 line of context instead of default 3

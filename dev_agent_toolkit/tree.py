@@ -1,7 +1,9 @@
 import argparse
 import os
 from pathlib import Path
+
 import pathspec
+
 
 def get_ignore_spec(root_dir: Path) -> pathspec.PathSpec:
     lines = [
