@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dev-agent-toolkit"
+version = "1.0.0"
+description = "🛠️ A suite of CLI utilities explicitly designed to be called by AI coding agents (Claude, Cursor, Copilot) to save tokens and improve context."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Varun Ruhella" }]
+keywords = ["git", "ai", "agent", "cursor", "claude", "copilot", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "rich>=13.0.0",
+    "pathspec>=0.11.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "black>=23.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+agent-tree = "dev_agent_toolkit.tree:main"
+agent-diff = "dev_agent_toolkit.diff:main"
+
+[project.urls]
+Homepage = "https://github.com/varungor365/dev-agent-toolkit"
+Repository = "https://github.com/varungor365/dev-agent-toolkit"

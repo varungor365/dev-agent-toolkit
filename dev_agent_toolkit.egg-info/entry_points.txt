@@ -1,0 +1,3 @@
+[console_scripts]
+agent-diff = dev_agent_toolkit.diff:main
+agent-tree = dev_agent_toolkit.tree:main
